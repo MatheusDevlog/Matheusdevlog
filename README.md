@@ -1,5 +1,5 @@
 ### Olá 👋
 
-Me chamo Matheus e sou desenvolvedor backend Python. Trabalho com Django, PostgreSQL e Docker construindo APIs REST e sistemas organizados, com cuidado pra deixar o código limpo e fácil de manter. Curto entender como as coisas funcionam por dentro e ver uma ideia sair do papel.
+Me chamo Matheus, desenvolvedor focado em Python e Engenharia de IA Aplicada. Construo agentes, fluxos de RAG e ferramentas práticas unindo LLMs (LangGraph, ChromaDB) com base sólida de engenharia (Clean Architecture, Pydantic, SQL, Docker e testes automatizados). Gosto de entender como os sistemas funcionam por dentro e transformar ideias em software limpo e útil.
 <br><br>
 Barcarena, Pará · [LinkedIn](https://www.linkedin.com/in/matheusdevsantos/)
